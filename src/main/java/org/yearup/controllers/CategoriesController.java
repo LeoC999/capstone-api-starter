@@ -18,8 +18,8 @@ import java.util.List;
 @CrossOrigin(origins = "http://127.0.0.1:5500")
 public class CategoriesController
 {
-    private CategoryService categoryService;
-    private ProductService productService;
+    private final CategoryService categoryService;
+    private final ProductService productService;
 
 
     // create an Autowired constructor to inject the categoryService and productService
@@ -37,6 +37,7 @@ public CategoriesController(CategoryService categoryService, ProductService prod
     }
 
     // add the appropriate annotation for a get action
+    @GetMapping("/{id}")
     public Category getById(@PathVariable int id)
     {
         // get the category by id
