@@ -17,7 +17,7 @@ import java.util.List;
 @RestController
 // add the annotation to make this controller the endpoint for the following url
 //Done
-@RequestMapping("localhost:8080/categories")
+@RequestMapping("/categories")
 // add annotation to allow cross site origin requests
 //Done
 @CrossOrigin(origins = "http://127.0.0.1:5500")
