@@ -34,7 +34,7 @@ public class CategoryService
                 orElseThrow(() ->
                         new ResponseStatusException(
                                 HttpStatus.NOT_FOUND
-                                ,("category not found!")));
+                                ,("category not found")));
     }
 
     public Category create(Category category)
